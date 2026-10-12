@@ -1,0 +1,381 @@
+/* ===========================================
+            EXPENSE PAGE
+=========================================== */
+
+.expense-page{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+/* ===========================================
+            HEADER
+=========================================== */
+
+.expense-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+}
+
+.expense-header h1{
+font-size:28px;
+color:#0f172a;
+margin-bottom:4px;
+}
+
+.expense-header p{
+font-size:14px;
+color:#64748b;
+}
+
+.expense-actions{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.expense-search{
+width:320px;
+height:42px;
+padding:0 15px;
+border:1px solid #dbe3ef;
+border-radius:10px;
+font-size:14px;
+outline:none;
+transition:.25s;
+}
+
+.expense-search:focus{
+border-color:#2563eb;
+box-shadow:0 0 8px rgba(37,99,235,.15);
+}
+
+/* SUMMARY CARD */
+
+.expense-summary{
+display:flex;
+gap:18px;
+}
+
+.summary-card{
+width:260px;
+background:#fff;
+padding:22px;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.summary-card h3{
+font-size:15px;
+color:#64748b;
+margin-bottom:10px;
+}
+
+.summary-card h2{
+font-size:32px;
+color:#2563eb;
+margin-bottom:8px;
+}
+
+.summary-card p{
+font-size:13px;
+color:#94a3b8;
+}
+
+/* ===========================================
+            FORM
+=========================================== */
+
+.expense-form-card{
+background:#fff;
+padding:24px;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.expense-form-card h2{
+font-size:22px;
+margin-bottom:20px;
+color:#0f172a;
+}
+
+.expense-form{
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr auto;
+gap:14px;
+align-items:center;
+}
+
+.expense-form input,
+.expense-form select{
+height:42px;
+padding:0 14px;
+border:1px solid #dbe3ef;
+border-radius:10px;
+font-size:14px;
+outline:none;
+transition:.25s;
+}
+
+.expense-form input:focus,
+.expense-form select:focus{
+border-color:#2563eb;
+box-shadow:0 0 8px rgba(37,99,235,.15);
+}
+
+.expense-form button{
+height:42px;
+padding:0 22px;
+border:none;
+border-radius:10px;
+background:#2563eb;
+color:white;
+font-size:14px;
+font-weight:600;
+cursor:pointer;
+transition:.25s;
+}
+
+.expense-form button:hover{
+background:#1d4ed8;
+}
+/* ===========================================
+            EXPENSE TABLE
+=========================================== */
+
+.expense-table{
+background:#fff;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+overflow:hidden;
+}
+
+.expense-table-header{
+display:grid;
+grid-template-columns:2fr 1.2fr 1fr 1.2fr 1.3fr;
+padding:16px 20px;
+background:#eff6ff;
+font-size:14px;
+font-weight:700;
+color:#2563eb;
+}
+
+.expense-row{
+display:grid;
+grid-template-columns:2fr 1.2fr 1fr 1.2fr 1.3fr;
+align-items:center;
+padding:16px 20px;
+border-top:1px solid #edf2f7;
+transition:.25s;
+}
+
+.expense-row:hover{
+background:#f8fbff;
+}
+
+.expense-row span{
+font-size:14px;
+color:#334155;
+}
+
+.expense-row span:first-child{
+font-weight:600;
+color:#0f172a;
+}
+
+.expense-amount{
+font-size:15px!important;
+font-weight:700!important;
+color:#16a34a!important;
+}
+
+.expense-buttons{
+display:flex;
+gap:10px;
+}
+
+.edit-btn{
+padding:8px 16px;
+border:none;
+border-radius:8px;
+background:#2563eb;
+color:white;
+font-size:13px;
+font-weight:600;
+cursor:pointer;
+transition:.25s;
+}
+
+.edit-btn:hover{
+background:#1d4ed8;
+}
+
+.delete-btn{
+padding:8px 16px;
+border:none;
+border-radius:8px;
+background:#ef4444;
+color:white;
+font-size:13px;
+font-weight:600;
+cursor:pointer;
+transition:.25s;
+}
+
+.delete-btn:hover{
+background:#dc2626;
+}
+
+/*  EMPTY STATE  */
+
+.empty-expense{
+padding:50px;
+text-align:center;
+font-size:18px;
+font-weight:600;
+color:#94a3b8;
+background:#fff;
+}
+
+/* ===========================================
+            RESPONSIVE
+=========================================== */
+
+@media(max-width:1200px){
+
+.expense-form{
+grid-template-columns:1fr 1fr;
+}
+
+.expense-form button{
+grid-column:span 2;
+}
+
+.expense-table-header,
+.expense-row{
+grid-template-columns:2fr 1fr 1fr;
+}
+
+.expense-table-header span:nth-child(4),
+.expense-table-header span:nth-child(5),
+.expense-row span:nth-child(4),
+.expense-row .expense-buttons{
+display:none;
+}
+
+.summary-card{
+width:100%;
+}
+
+}
+
+@media(max-width:768px){
+
+.expense-header{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.expense-actions{
+width:100%;
+}
+
+.expense-search{
+width:100%;
+}
+
+.expense-summary{
+flex-direction:column;
+}
+
+.summary-card{
+width:100%;
+}
+
+.expense-form{
+grid-template-columns:1fr;
+}
+
+.expense-form button{
+grid-column:auto;
+width:100%;
+}
+
+.expense-table{
+overflow-x:auto;
+}
+
+.expense-table-header,
+.expense-row{
+min-width:700px;
+}
+
+}
+
+/* ===========================================
+            SCROLLBAR
+=========================================== */
+
+.expense-table::-webkit-scrollbar,
+.main::-webkit-scrollbar{
+height:8px;
+width:8px;
+}
+
+.expense-table::-webkit-scrollbar-thumb,
+.main::-webkit-scrollbar-thumb{
+background:#cbd5e1;
+border-radius:20px;
+}
+
+.expense-table::-webkit-scrollbar-thumb:hover,
+.main::-webkit-scrollbar-thumb:hover{
+background:#94a3b8;
+}
+
+/* ===========================================
+            ANIMATIONS
+=========================================== */
+
+.summary-card,
+.expense-form-card,
+.expense-table{
+animation:fadeIn .35s ease;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(12px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* ===========================================
+            BADGES (Future Ready)
+=========================================== */
+
+.category-badge{
+display:inline-flex;
+align-items:center;
+padding:5px 12px;
+border-radius:20px;
+font-size:12px;
+font-weight:600;
+background:#eff6ff;
+color:#2563eb;
+}
+
+.food{background:#dcfce7;color:#15803d;}
+.travel{background:#dbeafe;color:#1d4ed8;}
+.shopping{background:#fce7f3;color:#be185d;}
+.health{background:#fee2e2;color:#dc2626;}
+.education{background:#ede9fe;color:#7c3aed;}
+.entertainment{background:#fef3c7;color:#b45309;}
+.bills{background:#e0f2fe;color:#0369a1;}
+.other{background:#f1f5f9;color:#475569;}

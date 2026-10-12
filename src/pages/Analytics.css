@@ -1,0 +1,142 @@
+.analytics-page{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+.analytics-header h1{
+font-size:28px;
+font-weight:700;
+color:#0f172a;
+}
+.analytics-header p{
+font-size:14px;
+color:#64748b;
+margin-top:4px;
+}
+.analytics-cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:16px;
+}
+.analytics-card{
+background:#fff;
+padding:20px;
+border-radius:16px;
+box-shadow:0 4px 12px rgba(0,0,0,.06);
+transition:.25s;
+}
+.analytics-card:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 24px rgba(0,0,0,.1);
+}
+.analytics-card span{
+font-size:30px;
+}
+.analytics-card h2{
+margin:12px 0 4px;
+font-size:26px;
+color:#0f172a;
+}
+.analytics-card p{
+font-size:14px;
+color:#64748b;
+}
+.analytics-panel{
+background:#fff;
+padding:20px;
+border-radius:16px;
+box-shadow:0 4px 12px rgba(0,0,0,.06);
+height:100%;
+}
+.analytics-panel h2{
+font-size:20px;
+margin-bottom:20px;
+color:#0f172a;
+}
+.analytics-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+@media(max-width:900px){
+.analytics-grid{
+grid-template-columns:1fr;
+}
+}
+.top-expense-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px 0;
+border-bottom:1px solid #e5e7eb;
+}
+.top-expense-row:last-child{
+border-bottom:none;
+}
+.top-left{
+display:flex;
+align-items:center;
+gap:14px;
+}
+.rank{
+width:34px;
+height:34px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+background:#2563eb;
+color:#fff;
+font-size:13px;
+font-weight:700;
+}
+.top-left h4{
+font-size:15px;
+margin:0;
+color:#0f172a;
+}
+.top-left p{
+font-size:12px;
+margin-top:2px;
+color:#64748b;
+}
+.top-expense-row strong{
+font-size:16px;
+color:#dc2626;
+}
+.ai-stats-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:16px;
+margin-top:18px;
+}
+.ai-stat-card{
+background:#f8fafc;
+padding:18px;
+border-radius:14px;
+text-align:center;
+transition:.25s;
+}
+.ai-stat-card:hover{
+transform:translateY(-3px);
+background:#eef4ff;
+}
+.ai-stat-card h3{
+font-size:28px;
+color:#2563eb;
+margin-bottom:8px;
+}
+.ai-stat-card p{
+font-size:14px;
+color:#64748b;
+}
+@media(max-width:900px){
+.ai-stats-grid{
+grid-template-columns:repeat(2,1fr);
+}
+}
+@media(max-width:600px){
+.ai-stats-grid{
+grid-template-columns:1fr;
+}
+}
