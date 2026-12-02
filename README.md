@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # 💸 SpendWise AI
 ### AI-Powered Expense Tracker & Group Expense Splitter
